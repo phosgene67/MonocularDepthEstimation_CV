@@ -6,7 +6,7 @@ A computer vision project focused on estimating depth from a single (monocular) 
 
 *   **`main.py`**: The primary execution script for running the depth estimation pipeline.
 *   **`gputest.py`**: A quick utility script to verify your CUDA/GPU acceleration setup.
-*   **`.vscode/`**: Local VS Code environment configurations.
+
 
 ---
 
